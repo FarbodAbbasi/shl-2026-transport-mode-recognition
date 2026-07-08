@@ -1,4 +1,4 @@
-# BD Lions — SHL Recognition Challenge 2026
+# SHL Recognition Challenge 2026
 
 This repository contains the code used by team BD Lions for the SHL Recognition Challenge 2026. The task is transportation mode recognition from smartphone inertial sensor data, using tri-axial accelerometer, gyroscope, and magnetometer signals recorded at three body positions (Bag, Hips, Torso).
 
