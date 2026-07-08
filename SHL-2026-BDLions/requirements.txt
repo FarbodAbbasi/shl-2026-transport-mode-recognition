@@ -1,0 +1,8 @@
+numpy
+scipy
+torch
+scikit-learn
+tqdm
+psutil
+momentfm
+transformers
